@@ -1,6 +1,6 @@
 {
   "cache_version": 2,
-  "updated_at": "2026-12-16T00:09:11.380578+09:00",
+  "updated_at": "2026-12-16T18:22:31.910861+09:00",
   "refresh_days": 30,
   "countries": {
     "KR": {
@@ -16,7 +16,7 @@
         "display": "1조 8,724억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:27:38.596943+09:00"
+        "last_updated": "2026-12-16T18:22:40.156696+09:00"
       },
       "inflation": {
         "value": 2.12309421458659,
@@ -26,11 +26,11 @@
         "last_updated": "2026-11-16T09:27:39.450889+09:00"
       },
       "unemployment": {
-        "value": 2.683,
-        "display": "2.7%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:27:55.556854+09:00"
+        "value": 2.014,
+        "display": "2.0%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:22:49.637743+09:00"
       },
       "min_wage": {
         "display": "10,320원 / 시간",
@@ -63,11 +63,11 @@
         "last_updated": "2026-12-16T00:09:14.094396+09:00"
       },
       "unemployment": {
-        "value": 4.198,
-        "display": "4.2%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:03.807212+09:00"
+        "value": 3.8,
+        "display": "3.8%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:22:51.109423+09:00"
       },
       "min_wage": {
         "display": "7.25달러 / 시간",
@@ -100,11 +100,11 @@
         "last_updated": "2026-11-16T09:28:04.647175+09:00"
       },
       "unemployment": {
-        "value": 3.711,
-        "display": "3.7%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:04.996519+09:00"
+        "value": 4.0,
+        "display": "4.0%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:23:00.215713+09:00"
       },
       "min_wage": {
         "display": "13.90유로 / 시간",
@@ -171,14 +171,14 @@
         "display": "4.4%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:10.671942+09:00"
+        "last_updated": "2026-12-16T18:23:22.600690+09:00"
       },
       "unemployment": {
-        "value": 4.521,
-        "display": "4.5%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:11.829995+09:00"
+        "value": 4.4,
+        "display": "4.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:23:23.984642+09:00"
       },
       "min_wage": {
         "display": "322,800포린트 / 월",
@@ -194,14 +194,14 @@
         "display": "2억 8,572만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:12.657349+09:00"
+        "last_updated": "2026-12-16T18:23:27.423350+09:00"
       },
       "gdp": {
         "value": 1445.6425841638102,
         "display": "1조 4,456억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:13.084309+09:00"
+        "last_updated": "2026-12-16T18:23:28.004833+09:00"
       },
       "inflation": {
         "value": 1.91333443295079,
@@ -211,11 +211,11 @@
         "last_updated": "2026-11-16T09:28:13.452612+09:00"
       },
       "unemployment": {
-        "value": 3.237,
-        "display": "3.2%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:13.809944+09:00"
+        "value": 3.816,
+        "display": "3.8%",
+        "source": "ILOSTAT",
+        "year": 2024,
+        "last_updated": "2026-12-16T18:23:43.963888+09:00"
       },
       "min_wage": {
         "display": "5,396,761루피아 / 월",
@@ -238,21 +238,21 @@
         "display": "1조 3,328억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:18.110280+09:00"
+        "last_updated": "2026-12-16T18:23:54.765197+09:00"
       },
       "inflation": {
         "value": 3.20363967869003,
         "display": "3.2%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:18.686946+09:00"
+        "last_updated": "2026-12-16T18:23:59.931332+09:00"
       },
       "unemployment": {
-        "value": 3.874,
-        "display": "3.9%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:19.147829+09:00"
+        "value": 4.1,
+        "display": "4.1%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:24:01.390067+09:00"
       },
       "min_wage": {
         "display": "14.71유로 / 시간",
@@ -284,28 +284,28 @@
         "display": "1억 4,351만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:23.547593+09:00"
+        "last_updated": "2026-12-16T18:24:03.180487+09:00"
       },
       "gdp": {
         "value": 2561.31016935874,
         "display": "2조 5,613억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:23.998296+09:00"
+        "last_updated": "2026-12-16T18:24:03.583055+09:00"
       },
       "inflation": {
         "value": 8.71986939402666,
         "display": "8.7%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:24.382448+09:00"
+        "last_updated": "2026-12-16T18:24:07.978003+09:00"
       },
       "unemployment": {
-        "value": 2.133,
+        "value": 2.093,
         "display": "2.1%",
-        "source": "World Bank",
+        "source": "ILOSTAT",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:24.727710+09:00"
+        "last_updated": "2026-12-16T18:24:09.694145+09:00"
       },
       "min_wage": {
         "display": "27,093루블 / 월",
@@ -321,7 +321,7 @@
         "display": "1,902만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:25.487255+09:00"
+        "last_updated": "2026-12-16T18:24:10.430550+09:00"
       },
       "gdp": {
         "value": 428.677977854826,
@@ -338,11 +338,11 @@
         "last_updated": "2026-11-16T09:28:26.901562+09:00"
       },
       "unemployment": {
-        "value": 5.992,
-        "display": "6.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:27.606764+09:00"
+        "value": 6.4,
+        "display": "6.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:24:26.413917+09:00"
       },
       "min_wage": {
         "display": "4,050레이 / 월",
@@ -358,28 +358,28 @@
         "display": "3,598만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:28.413910+09:00"
+        "last_updated": "2026-12-16T18:24:29.683695+09:00"
       },
       "gdp": {
         "value": 472.193128644597,
         "display": "4,722억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:29.354766+09:00"
+        "last_updated": "2026-12-16T18:24:30.030413+09:00"
       },
       "inflation": {
         "value": 1.38060872293691,
         "display": "1.4%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:29.745578+09:00"
+        "last_updated": "2026-12-16T18:24:30.752644+09:00"
       },
       "unemployment": {
         "value": 3.764,
         "display": "3.8%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:30.209540+09:00"
+        "last_updated": "2026-12-16T18:24:32.863683+09:00"
       },
       "min_wage": {
         "display": "1,700링깃 / 월",
@@ -402,7 +402,7 @@
         "display": "1조 8,326억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:31.647435+09:00"
+        "last_updated": "2026-12-16T18:24:40.562947+09:00"
       },
       "inflation": {
         "value": 3.80957950037393,
@@ -412,11 +412,11 @@
         "last_updated": "2026-11-16T09:28:31.992569+09:00"
       },
       "unemployment": {
-        "value": 2.673,
-        "display": "2.7%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:32.401257+09:00"
+        "value": 2.807,
+        "display": "2.8%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:24:49.243057+09:00"
       },
       "min_wage": {
         "display": "315.04페소 / 일",
@@ -449,11 +449,11 @@
         "last_updated": "2026-11-16T09:28:35.557802+09:00"
       },
       "unemployment": {
-        "value": 9.0,
-        "display": "9.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:36.098022+09:00"
+        "value": 10.617,
+        "display": "10.6%",
+        "source": "ILOSTAT",
+        "year": 2017,
+        "last_updated": "2026-12-16T18:25:19.858857+09:00"
       },
       "min_wage": {
         "display": "17.07디르함 / 시간",
@@ -486,11 +486,11 @@
         "last_updated": "2026-11-19T11:05:28.138269+09:00"
       },
       "unemployment": {
-        "value": 1.523,
+        "value": 1.452,
         "display": "1.5%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:38.316448+09:00"
+        "source": "ILOSTAT",
+        "year": 2024,
+        "last_updated": "2026-12-16T18:25:21.343526+09:00"
       },
       "min_wage": {
         "display": "5,310,000동 / 월",
@@ -523,11 +523,11 @@
         "last_updated": "2026-11-16T09:28:39.488454+09:00"
       },
       "unemployment": {
-        "value": 5.97,
-        "display": "6.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:39.888478+09:00"
+        "value": 5.122,
+        "display": "5.1%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:22.741217+09:00"
       },
       "min_wage": {
         "display": "1,621헤알 / 월",
@@ -560,11 +560,11 @@
         "last_updated": "2026-11-16T09:28:41.263365+09:00"
       },
       "unemployment": {
-        "value": 3.038,
-        "display": "3.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:41.674904+09:00"
+        "value": 5.954,
+        "display": "6.0%",
+        "source": "ILOSTAT",
+        "year": 2017,
+        "last_updated": "2026-12-16T18:25:24.104388+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -597,11 +597,11 @@
         "last_updated": "2026-11-16T09:28:43.769469+09:00"
       },
       "unemployment": {
-        "value": 7.123,
-        "display": "7.1%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:44.307992+09:00"
+        "value": 7.406,
+        "display": "7.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:25.546508+09:00"
       },
       "min_wage": {
         "display": "308디나르 / 시간",
@@ -634,11 +634,11 @@
         "last_updated": "2026-11-16T09:28:45.962237+09:00"
       },
       "unemployment": {
-        "value": 8.694,
-        "display": "8.7%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:46.325210+09:00"
+        "value": 7.7,
+        "display": "7.7%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:26.527409+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -671,11 +671,11 @@
         "last_updated": "2026-11-16T09:28:47.686025+09:00"
       },
       "unemployment": {
-        "value": 10.376,
-        "display": "10.4%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:48.102916+09:00"
+        "value": 10.2,
+        "display": "10.2%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:27.986446+09:00"
       },
       "min_wage": {
         "display": "9.26유로 / 시간",
@@ -708,11 +708,11 @@
         "last_updated": "2026-11-16T09:28:49.587368+09:00"
       },
       "unemployment": {
-        "value": 2.818,
-        "display": "2.8%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:50.175129+09:00"
+        "value": 2.6,
+        "display": "2.6%",
+        "source": "ILOSTAT",
+        "year": 2018,
+        "last_updated": "2026-12-16T18:25:29.304288+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -745,11 +745,11 @@
         "last_updated": "2026-11-16T09:28:51.599934+09:00"
       },
       "unemployment": {
-        "value": 2.174,
-        "display": "2.2%",
-        "source": "World Bank",
+        "value": 1.744,
+        "display": "1.7%",
+        "source": "ILOSTAT",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:52.107748+09:00"
+        "last_updated": "2026-12-16T18:25:30.709247+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -782,11 +782,11 @@
         "last_updated": "2026-11-16T09:28:53.548557+09:00"
       },
       "unemployment": {
-        "value": 4.746,
-        "display": "4.7%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:53.951087+09:00"
+        "value": 5.1,
+        "display": "5.1%",
+        "source": "ILOSTAT",
+        "year": 2020,
+        "last_updated": "2026-12-16T18:25:32.137059+09:00"
       },
       "min_wage": {
         "display": "12.71파운드 / 시간",
@@ -819,11 +819,11 @@
         "last_updated": "2026-11-16T09:28:55.646168+09:00"
       },
       "unemployment": {
-        "value": 5.582,
-        "display": "5.6%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:28:56.073071+09:00"
+        "value": 6.4,
+        "display": "6.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:33.540820+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -856,11 +856,11 @@
         "last_updated": "2026-11-16T09:28:58.146467+09:00"
       },
       "unemployment": {
-        "value": 9.834,
-        "display": "9.8%",
-        "source": "World Bank",
-        "year": 2021,
-        "last_updated": "2026-11-16T09:28:58.689135+09:00"
+        "value": 9.681,
+        "display": "9.7%",
+        "source": "ILOSTAT",
+        "year": 2016,
+        "last_updated": "2026-12-16T18:25:34.501845+09:00"
       },
       "min_wage": {
         "display": "8,647흐리브냐 / 월",
@@ -893,11 +893,11 @@
         "last_updated": "2026-11-16T09:29:00.315652+09:00"
       },
       "unemployment": {
-        "value": 6.781,
-        "display": "6.8%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:00.820049+09:00"
+        "value": 9.1,
+        "display": "9.1%",
+        "source": "ILOSTAT",
+        "year": 2007,
+        "last_updated": "2026-12-16T18:25:35.933696+09:00"
       },
       "min_wage": {
         "display": "7,000이집트파운드 / 월",
@@ -930,11 +930,11 @@
         "last_updated": "2026-11-16T09:29:02.361094+09:00"
       },
       "unemployment": {
-        "value": 6.391,
-        "display": "6.4%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:02.788851+09:00"
+        "value": 6.6,
+        "display": "6.6%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:37.359455+09:00"
       },
       "min_wage": {
         "display": "-",
@@ -967,11 +967,11 @@
         "last_updated": "2026-11-16T09:29:04.065161+09:00"
       },
       "unemployment": {
-        "value": 2.451,
-        "display": "2.5%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:04.475551+09:00"
+        "value": 2.4,
+        "display": "2.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:38.778890+09:00"
       },
       "min_wage": {
         "display": "1,121엔 / 시간",
@@ -1004,11 +1004,11 @@
         "last_updated": "2026-11-16T09:29:06.025979+09:00"
       },
       "unemployment": {
-        "value": 2.825,
-        "display": "2.8%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:06.522067+09:00"
+        "value": 3.1,
+        "display": "3.1%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:40.199595+09:00"
       },
       "min_wage": {
         "display": "22,400코루나 / 월",
@@ -1041,11 +1041,11 @@
         "last_updated": "2026-11-16T09:29:07.917923+09:00"
       },
       "unemployment": {
-        "value": 8.974,
-        "display": "9.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:08.459267+09:00"
+        "value": 10.075,
+        "display": "10.1%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:41.678934+09:00"
       },
       "min_wage": {
         "display": "529,000페소 / 월",
@@ -1078,11 +1078,11 @@
         "last_updated": "2026-11-16T09:29:10.080818+09:00"
       },
       "unemployment": {
-        "value": 4.771,
-        "display": "4.8%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:10.646606+09:00"
+        "value": 4.892,
+        "display": "4.9%",
+        "source": "ILOSTAT",
+        "year": 2017,
+        "last_updated": "2026-12-16T18:25:42.627075+09:00"
       },
       "min_wage": {
         "display": "85,000텡게 / 월",
@@ -1115,11 +1115,11 @@
         "last_updated": "2026-11-16T09:29:11.880965+09:00"
       },
       "unemployment": {
-        "value": 6.907,
-        "display": "6.9%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:12.392342+09:00"
+        "value": 5.974,
+        "display": "6.0%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:44.039167+09:00"
       },
       "min_wage": {
         "display": "17.20캐나다달러 / 시간",
@@ -1152,11 +1152,11 @@
         "last_updated": "2026-11-16T09:29:14.120297+09:00"
       },
       "unemployment": {
-        "value": 8.29,
-        "display": "8.3%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:14.654008+09:00"
+        "value": 7.708,
+        "display": "7.7%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:45.068531+09:00"
       },
       "min_wage": {
         "display": "1,750,905페소 / 월",
@@ -1189,11 +1189,11 @@
         "last_updated": "2026-11-16T09:29:17.090040+09:00"
       },
       "unemployment": {
-        "value": 5.002,
-        "display": "5.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:17.643203+09:00"
+        "value": 4.4,
+        "display": "4.4%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:46.446713+09:00"
       },
       "min_wage": {
         "display": "1,050유로 / 월",
@@ -1226,11 +1226,11 @@
         "last_updated": "2026-11-16T09:29:19.385033+09:00"
       },
       "unemployment": {
-        "value": 0.781,
-        "display": "0.8%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:19.750708+09:00"
+        "value": 0.671,
+        "display": "0.7%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:47.890302+09:00"
       },
       "min_wage": {
         "display": "400바트 / 일",
@@ -1263,11 +1263,11 @@
         "last_updated": "2026-11-16T09:29:21.458595+09:00"
       },
       "unemployment": {
-        "value": 8.52,
+        "value": 8.5,
         "display": "8.5%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:21.826075+09:00"
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:49.289055+09:00"
       },
       "min_wage": {
         "display": "28,075.5리라 / 월",
@@ -1300,11 +1300,11 @@
         "last_updated": "2026-11-16T09:29:23.471240+09:00"
       },
       "unemployment": {
-        "value": 8.36,
-        "display": "8.4%",
-        "source": "World Bank",
+        "value": 8.306,
+        "display": "8.3%",
+        "source": "ILOSTAT",
         "year": 2025,
-        "last_updated": "2026-11-16T09:29:23.973847+09:00"
+        "last_updated": "2026-12-16T18:25:50.715800+09:00"
       },
       "min_wage": {
         "display": "업종·지역별 상이",
@@ -1337,11 +1337,11 @@
         "last_updated": "2026-11-16T09:29:25.554456+09:00"
       },
       "unemployment": {
-        "value": 2.976,
-        "display": "3.0%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:25.962464+09:00"
+        "value": 3.5,
+        "display": "3.5%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:52.109303+09:00"
       },
       "min_wage": {
         "display": "4,806즈워티 / 월",
@@ -1374,11 +1374,11 @@
         "last_updated": "2026-11-16T09:29:27.315339+09:00"
       },
       "unemployment": {
-        "value": 7.542,
-        "display": "7.5%",
-        "source": "World Bank",
-        "year": 2025,
-        "last_updated": "2026-11-16T09:29:27.713166+09:00"
+        "value": 8.5,
+        "display": "8.5%",
+        "source": "ILOSTAT",
+        "year": 2026,
+        "last_updated": "2026-12-16T18:25:53.064491+09:00"
       },
       "min_wage": {
         "display": "12.02유로 / 시간",
