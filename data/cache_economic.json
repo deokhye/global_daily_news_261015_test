@@ -1,6 +1,6 @@
 {
   "cache_version": 2,
-  "updated_at": "2026-12-16T18:22:31.910861+09:00",
+  "updated_at": "2026-12-17T10:39:09.296960+09:00",
   "refresh_days": 30,
   "countries": {
     "KR": {
@@ -9,7 +9,7 @@
         "display": "5,168만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:27:37.737049+09:00"
+        "last_updated": "2026-12-17T10:39:09.890762+09:00"
       },
       "gdp": {
         "value": 1872.37496155315,
@@ -23,7 +23,7 @@
         "display": "2.1%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:27:39.450889+09:00"
+        "last_updated": "2026-12-17T10:39:10.849449+09:00"
       },
       "unemployment": {
         "value": 2.014,
@@ -97,7 +97,7 @@
         "display": "2.2%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:04.647175+09:00"
+        "last_updated": "2026-12-17T10:39:11.593943+09:00"
       },
       "unemployment": {
         "value": 4.0,
@@ -157,14 +157,14 @@
         "display": "951만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:06.063537+09:00"
+        "last_updated": "2026-12-17T10:39:12.014029+09:00"
       },
       "gdp": {
         "value": 246.490213513054,
         "display": "2,465억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:08.431539+09:00"
+        "last_updated": "2026-12-17T10:39:12.719306+09:00"
       },
       "inflation": {
         "value": 4.41198445905566,
@@ -208,7 +208,7 @@
         "display": "1.9%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:13.452612+09:00"
+        "last_updated": "2026-12-17T10:39:13.524031+09:00"
       },
       "unemployment": {
         "value": 3.816,
@@ -231,7 +231,7 @@
         "display": "1,809만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:17.073907+09:00"
+        "last_updated": "2026-12-17T10:39:13.954402+09:00"
       },
       "gdp": {
         "value": 1332.76765110039,
@@ -328,14 +328,14 @@
         "display": "4,287억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:26.171256+09:00"
+        "last_updated": "2026-12-17T10:39:15.897495+09:00"
       },
       "inflation": {
         "value": 7.18903362292063,
         "display": "7.2%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:26.901562+09:00"
+        "last_updated": "2026-12-17T10:39:16.378869+09:00"
       },
       "unemployment": {
         "value": 6.4,
@@ -395,7 +395,7 @@
         "display": "1억 3,195만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:31.252582+09:00"
+        "last_updated": "2026-12-17T10:39:16.799982+09:00"
       },
       "gdp": {
         "value": 1832.64136477552,
@@ -409,7 +409,7 @@
         "display": "3.8%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:31.992569+09:00"
+        "last_updated": "2026-12-17T10:39:17.173515+09:00"
       },
       "unemployment": {
         "value": 2.807,
@@ -432,21 +432,21 @@
         "display": "3,843만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:34.222620+09:00"
+        "last_updated": "2026-12-17T10:39:17.570105+09:00"
       },
       "gdp": {
         "value": 182.37425061228,
         "display": "1,824억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:34.961677+09:00"
+        "last_updated": "2026-12-17T10:39:17.878974+09:00"
       },
       "inflation": {
         "value": 0.701902154839544,
         "display": "0.7%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:35.557802+09:00"
+        "last_updated": "2026-12-17T10:39:18.177730+09:00"
       },
       "unemployment": {
         "value": 10.617,
@@ -513,7 +513,7 @@
         "display": "2조 2,799억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:39.096843+09:00"
+        "last_updated": "2026-12-17T10:39:40.761984+09:00"
       },
       "inflation": {
         "value": 5.01675279604836,
@@ -580,7 +580,7 @@
         "display": "655만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:42.371438+09:00"
+        "last_updated": "2026-12-17T10:40:10.434174+09:00"
       },
       "gdp": {
         "value": 99.9533244729042,
