@@ -1,6 +1,6 @@
 {
   "cache_version": 2,
-  "updated_at": "2026-12-18T08:58:31.401483+09:00",
+  "updated_at": "2026-12-19T08:57:28.905579+09:00",
   "refresh_days": 30,
   "countries": {
     "KR": {
@@ -650,25 +650,25 @@
     },
     "ES": {
       "population": {
-        "value": 49355143.0,
+        "value": 49359198.0,
         "display": "4,936만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:46.705061+09:00"
+        "last_updated": "2026-12-19T08:57:39.957101+09:00"
       },
       "gdp": {
-        "value": 1906.45330998588,
-        "display": "1조 9,065억 USD",
+        "value": 1909.68506175843,
+        "display": "1조 9,097억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:47.194883+09:00"
+        "last_updated": "2026-12-19T08:57:40.612529+09:00"
       },
       "inflation": {
         "value": 2.67326741144651,
         "display": "2.7%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:47.686025+09:00"
+        "last_updated": "2026-12-19T08:57:41.131534+09:00"
       },
       "unemployment": {
         "value": 10.2,
@@ -691,14 +691,14 @@
         "display": "611만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:48.690155+09:00"
+        "last_updated": "2026-12-19T08:57:41.438634+09:00"
       },
       "gdp": {
         "value": 603.869516998738,
         "display": "6,039억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:49.113799+09:00"
+        "last_updated": "2026-12-19T08:57:42.103518+09:00"
       },
       "inflation": {
         "value": 0.902998495002676,
@@ -728,14 +728,14 @@
         "display": "1,151만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:50.801070+09:00"
+        "last_updated": "2026-12-19T08:57:49.685777+09:00"
       },
       "gdp": {
-        "value": 552.3249190958719,
-        "display": "5,523억 USD",
+        "value": 614.398363861427,
+        "display": "6,144억 USD",
         "source": "World Bank",
-        "year": 2024,
-        "last_updated": "2026-11-16T09:28:51.200131+09:00"
+        "year": 2025,
+        "last_updated": "2026-12-19T08:57:49.985319+09:00"
       },
       "inflation": {
         "value": 1.250865245598,
@@ -761,25 +761,25 @@
     },
     "GB": {
       "population": {
-        "value": 69487000.0,
-        "display": "6,949만 명",
+        "value": 69502000.0,
+        "display": "6,950만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:52.576620+09:00"
+        "last_updated": "2026-12-19T08:57:57.620057+09:00"
       },
       "gdp": {
-        "value": 4002.5875418460096,
-        "display": "4조 26억 USD",
+        "value": 4008.81948693678,
+        "display": "4조 88억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:53.134543+09:00"
+        "last_updated": "2026-12-19T08:57:57.951394+09:00"
       },
       "inflation": {
         "value": 3.88306881625999,
         "display": "3.9%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:53.548557+09:00"
+        "last_updated": "2026-12-19T08:57:58.307042+09:00"
       },
       "unemployment": {
         "value": 5.1,
@@ -798,11 +798,11 @@
     },
     "AT": {
       "population": {
-        "value": 9208163.0,
+        "value": 9206585.0,
         "display": "921만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:54.522557+09:00"
+        "last_updated": "2026-12-19T08:57:58.962803+09:00"
       },
       "gdp": {
         "value": 579.470021095418,
@@ -839,7 +839,7 @@
         "display": "3,898만 명",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:56.524711+09:00"
+        "last_updated": "2026-12-19T08:58:14.023341+09:00"
       },
       "gdp": {
         "value": 214.23331278439701,
