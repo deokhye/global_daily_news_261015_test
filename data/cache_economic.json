@@ -1,6 +1,6 @@
 {
   "cache_version": 2,
-  "updated_at": "2026-12-21T08:58:56.163081+09:00",
+  "updated_at": "2026-12-22T11:27:31.535641+09:00",
   "refresh_days": 30,
   "countries": {
     "KR": {
@@ -268,7 +268,7 @@
         "display": "3.6%",
         "source": "ILOSTAT",
         "year": 2021,
-        "last_updated": "2026-11-17T12:16:26.818387+09:00"
+        "last_updated": "2026-12-22T11:27:36.885689+09:00"
       },
       "min_wage": {
         "display": "29,500대만달러 / 월",
@@ -879,11 +879,11 @@
         "last_updated": "2026-12-21T08:59:06.803893+09:00"
       },
       "gdp": {
-        "value": 365.254630179737,
+        "value": 365.25463139054403,
         "display": "3,653억 USD",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:28:59.762402+09:00"
+        "last_updated": "2026-12-22T11:27:37.967350+09:00"
       },
       "inflation": {
         "value": 14.0735136645933,
@@ -1260,7 +1260,7 @@
         "display": "34.9%",
         "source": "World Bank",
         "year": 2025,
-        "last_updated": "2026-11-16T09:29:21.458595+09:00"
+        "last_updated": "2026-12-22T11:27:38.909167+09:00"
       },
       "unemployment": {
         "value": 8.5,
